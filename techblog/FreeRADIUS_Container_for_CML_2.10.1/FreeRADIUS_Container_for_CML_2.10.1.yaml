@@ -1,0 +1,685 @@
+annotations:
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#000000'
+    rotation: 0
+    text_bold: false
+    text_content: 'NW: 192.168.255.0/24'
+    text_font: monospace
+    text_italic: false
+    text_size: 18
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -160.0
+    y1: -240.0
+    z_index: 0
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#000000'
+    rotation: 0
+    text_bold: false
+    text_content: '.11'
+    text_font: monospace
+    text_italic: false
+    text_size: 18
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -320.0
+    y1: 0.0
+    z_index: 0
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#000000'
+    rotation: 0
+    text_bold: false
+    text_content: '.201'
+    text_font: monospace
+    text_italic: false
+    text_size: 18
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 0.0
+    y1: 200.0
+    z_index: 0
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#000000'
+    rotation: 0
+    text_bold: false
+    text_content: '.101'
+    text_font: monospace
+    text_italic: false
+    text_size: 18
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 200.0
+    y1: -120.0
+    z_index: 0
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#000000'
+    rotation: 0
+    text_bold: false
+    text_content: '.102'
+    text_font: monospace
+    text_italic: false
+    text_size: 18
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 200.0
+    y1: 80.0
+    z_index: 0
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#000000'
+    rotation: 0
+    text_bold: false
+    text_content: '.1'
+    text_font: monospace
+    text_italic: false
+    text_size: 18
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -120.0
+    y1: -80.0
+    z_index: 0
+smart_annotations: []
+nodes:
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n0
+    image_definition: null
+    label: L2 Switch
+    node_definition: unmanaged_switch
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -40
+    y: 40
+    interfaces:
+      - id: i0
+        label: port0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i1
+        label: port1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i2
+        label: port2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i3
+        label: port3
+        mac_address: null
+        type: physical
+        slot: 3
+      - id: i4
+        label: port4
+        mac_address: null
+        type: physical
+        slot: 4
+      - id: i5
+        label: port5
+        mac_address: null
+        type: physical
+        slot: 5
+      - id: i6
+        label: port6
+        mac_address: null
+        type: physical
+        slot: 6
+      - id: i7
+        label: port7
+        mac_address: null
+        type: physical
+        slot: 7
+  - boot_disk_size: null
+    configuration:
+      - name: iosxe_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 4435 bytes\n\
+          !\n! Last configuration change at 10:37:29 UTC Tue Dec 22 2026 by localadmin\n\
+          !\nversion 17.18\nservice timestamps debug datetime msec\nservice timestamps\
+          \ log datetime msec\nplatform qfp utilization monitor load 80\nplatform\
+          \ sslvpn use-pd\nplatform console serial\n!\nhostname ios-xe\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nno logging console\naaa new-model\n!\n!\naaa group\
+          \ server radius RADIUS-Group\n server name RADIUS-Server-01\n server name\
+          \ RADIUS-Server-02\n!\naaa authentication login VTY group RADIUS-Group local\n\
+          aaa authentication login CONSOLE local\naaa authorization console\naaa authorization\
+          \ exec VTY group RADIUS-Group local\naaa authorization exec CONSOLE local\n\
+          !\n!\naaa session-id common\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\nip domain\
+          \ name lab.test\n!\n!\n!\nlogin on-success log\n!\n!\nsubscriber templating\n\
+          !\n!\n!\ncrypto pki trustpoint SLA-TrustPoint\n enrollment pkcs12\n revocation-check\
+          \ crl\n hash sha512\n!\n!\ncrypto pki certificate chain SLA-TrustPoint\n\
+          \ certificate ca 01\n  30820321 30820209 A0030201 02020101 300D0609 2A864886\
+          \ F70D0101 0B050030\n  32310E30 0C060355 040A1305 43697363 6F312030 1E060355\
+          \ 04031317 43697363\n  6F204C69 63656E73 696E6720 526F6F74 20434130 1E170D31\
+          \ 33303533 30313934\n  3834375A 170D3338 30353330 31393438 34375A30 32310E30\
+          \ 0C060355 040A1305\n  43697363 6F312030 1E060355 04031317 43697363 6F204C69\
+          \ 63656E73 696E6720\n  526F6F74 20434130 82012230 0D06092A 864886F7 0D010101\
+          \ 05000382 010F0030\n  82010A02 82010100 A6BCBD96 131E05F7 145EA72C 2CD686E6\
+          \ 17222EA1 F1EFF64D\n  CBB4C798 212AA147 C655D8D7 9471380D 8711441E 1AAF071A\
+          \ 9CAE6388 8A38E520\n  1C394D78 462EF239 C659F715 B98C0A59 5BBB5CBD 0CFEBEA3\
+          \ 700A8BF7 D8F256EE\n  4AA4E80D DB6FD1C9 60B1FD18 FFC69C96 6FA68957 A2617DE7\
+          \ 104FDC5F EA2956AC\n  7390A3EB 2B5436AD C847A2C5 DAB553EB 69A9A535 58E9F3E3\
+          \ C0BD23CF 58BD7188\n  68E69491 20F320E7 948E71D7 AE3BCC84 F10684C7 4BC8E00F\
+          \ 539BA42B 42C68BB7\n  C7479096 B4CB2D62 EA2F505D C7B062A4 6811D95B E8250FC4\
+          \ 5D5D5FB8 8F27D191\n  C55F0D76 61F9A4CD 3D992327 A8BB03BD 4E6D7069 7CBADF8B\
+          \ DF5F4368 95135E44\n  DFC7C6CF 04DD7FD1 02030100 01A34230 40300E06 03551D0F\
+          \ 0101FF04 04030201\n  06300F06 03551D13 0101FF04 05300301 01FF301D 0603551D\
+          \ 0E041604 1449DC85\n  4B3D31E5 1B3E6A17 606AF333 3D3B4C73 E8300D06 092A8648\
+          \ 86F70D01 010B0500\n  03820101 00507F24 D3932A66 86025D9F E838AE5C 6D4DF6B0\
+          \ 49631C78 240DA905\n  604EDCDE FF4FED2B 77FC460E CD636FDB DD44681E 3A5673AB\
+          \ 9093D3B1 6C9E3D8B\n  D98987BF E40CBD9E 1AECA0C2 2189BB5C 8FA85686 CD98B646\
+          \ 5575B146 8DFC66A8\n  467A3DF4 4D565700 6ADF0F0D CF835015 3C04FF7C 21E878AC\
+          \ 11BA9CD2 55A9232C\n  7CA7B7E6 C1AF74F6 152E99B7 B1FCF9BB E973DE7F 5BDDEB86\
+          \ C71E3B49 1765308B\n  5FB0DA06 B92AFE7F 494E8A9E 07B85737 F3A58BE1 1A48A229\
+          \ C37C1E69 39F08678\n  80DDCD16 D6BACECA EEBC7CF9 8428787B 35202CDC 60E4616A\
+          \ B623CDBD 230E3AFB\n  418616A9 4093E049 4D10AB75 27E86F73 932E35B5 8862FDAE\
+          \ 0275156F 719BB2F0\n  D697DF7F 28\n  \tquit\n!\n!\nlicense udi pid C8000V\
+          \ sn 9C53LKKYN8I\nmemory free low-watermark processor 203647\ndiagnostic\
+          \ bootup level minimal\n!\n!\n!\nenable secret 9 $9$qh/.FGWcFcXaHk$awUQ0XT/mOF4GDuG0RGETmEUD7VigKh3g.XnYBzw03g\n\
+          !\nusername localadmin privilege 15 secret 9 $9$c7B.nqL0q11maE$K.C9bWQl0y46Pf43LOEzuVpT5Dzu.zEWOugMhkZN6i.\n\
+          !\nredundancy\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ninterface GigabitEthernet1\n\
+          \ ip dhcp client client-id ascii cisco-5254.0022.02ef-Gi1\n ip address 192.168.255.11\
+          \ 255.255.255.0\n negotiation auto\n!\ninterface GigabitEthernet2\n no ip\
+          \ address\n shutdown\n negotiation auto\n!\ninterface GigabitEthernet3\n\
+          \ no ip address\n shutdown\n negotiation auto\n!\ninterface GigabitEthernet4\n\
+          \ no ip address\n shutdown\n negotiation auto\n!\nip forward-protocol nd\n\
+          !\nip http server\nip http authentication local\nip http secure-server\n\
+          ip http client source-interface GigabitEthernet1\nip tftp source-interface\
+          \ GigabitEthernet1\nip ssh bulk-mode 131072\n!\n!\n!\nradius server RADIUS-Server-01\n\
+          \ address ipv4 192.168.255.101 auth-port 1812 acct-port 1813\n key SharedSecretKey-123\n\
+          !\nradius server RADIUS-Server-02\n address ipv4 192.168.255.102 auth-port\
+          \ 1812 acct-port 1813\n key SharedSecretKey-123\n!\n!\n!\ncontrol-plane\n\
+          !\n!\nline con 0\n exec-timeout 0 0\n activation-character 13\n authorization\
+          \ exec CONSOLE\n login authentication CONSOLE\n stopbits 1\nline aux 0\n\
+          \ activation-character 13\nline vty 0 4\n exec-timeout 0 0\n activation-character\
+          \ 13\n authorization exec VTY\n login authentication VTY\n transport input\
+          \ ssh\nline vty 5 15\n activation-character 13\n authorization exec VTY\n\
+          \ login authentication VTY\n transport input ssh\n!\n!\n!\n!\n!\n!\ncrypto\
+          \ key generate rsa modulus 4096\n!\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n1
+    image_definition: null
+    label: ios-xe
+    node_definition: cat8000v
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -400
+    y: 40
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: radiusd.conf
+        content: |-
+          #
+          # FreeRADIUS Version 3.2.7 を想定
+          #
+
+          #
+          # 変数
+          #
+          # mods-enabled/files から参照される変数の定義
+          # PathにVersion情報 (3.0)が含まれているので、別環境や別Versionに設定を流用する場合は注意
+          raddbdir = /etc/freeradius/3.0
+          confdir = ${raddbdir}
+          modconfdir = ${confdir}/mods-config
+
+          #
+          # ログ
+          #
+          log {
+              #  標準出力 (stdout)にログを出力
+              destination = stdout
+
+              # stderr と stdout に出力される重要メッセージをハイライト
+              colourise = yes
+
+              # リクエストに含まれる User-Name の情報をログに記録
+              stripped_names = yes
+
+              # 全ての認証結果をログに記録
+              auth = yes
+
+              # 認証リクエストと共にパスワードを記録
+              # auth_badpass - パスワードが拒否された場合に記録
+              # auth_goodpass - パスワードが正しい場合に記録
+              auth_badpass = yes
+              auth_goodpass = yes
+          }
+
+          # NAD (Network Access Device)の定義
+          # CML 2.10.1 のデフォルトで内蔵されたNode Definitionから clients.conf の定義が削除されたため、該当部分を radiusd.conf 内に直接記述
+          #$INCLUDE clients.conf
+          client ALL-NETWORK {
+              ipaddr = *
+              secret = SharedSecretKey-123
+              require_message_authenticator = no
+              nas_type = other
+          }
+
+          #
+          # モジュールの読み込み
+          #
+          modules {
+              $INCLUDE mods-enabled/files
+
+              $INCLUDE mods-enabled/pap
+          }
+
+          #
+          # Virutal Server
+          #
+          # モジュールとしては読み込まず、必要な設定のみを直書き
+          #$INCLUDE sites-enabled/
+
+          server default {
+              # 認証リクエストを受け取る設定
+              listen {
+                  type = auth
+                  ipaddr = *
+                  port = 1812
+              }
+
+              # 認証要求パケットが届いた際の処理フロー
+              authorize {
+                  # users ファイルを検索
+                  files
+
+                  # 「NADから送られてきた User-Password」と「users ファイル内の Cleartext-Password」の比較準備
+                  pap
+              }
+
+              # 実際にパスワードが正しいか検証するセクション
+              authenticate {
+                  # PAP認証の場合の処理
+                  Auth-Type PAP {
+                      pap
+                  }
+              }
+          }
+      - name: users
+        content: |-
+          raduser Cleartext-Password := "Pa$$w0rd123"
+
+          radadmin Cleartext-Password := "AdminPa$$w0rd"
+              Cisco-AVPair = "shell:priv-lvl=15"
+      - name: environment
+        content: |-
+          # Create additional environment variables
+          # run freeradius with -X (for debugging)
+          # be sure to use no quotes around the string (even if it contains
+          # spaces)!
+          #
+          # A copy of the logfile can be found in /var/log/freeradius
+          #
+          # ARGS=-f -lstdout
+          # ARGS=-X
+      - name: boot.sh
+        content: |-
+          # insert more commands here
+          ip addr flush dev eth0
+          ip address add dev eth0 192.168.255.101/24
+          #
+          # keep the next line to indicate that the machine is ready
+          echo "READY" >/dev/console
+          exit 0
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n2
+    image_definition: null
+    label: radius01 (FreeRADIUS)
+    node_definition: radius
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 320
+    y: -80
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i1
+        label: eth1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i2
+        label: eth2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i3
+        label: eth3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: radiusd.conf
+        content: |-
+          #
+          # FreeRADIUS Version 3.2.7 を想定
+          #
+
+          #
+          # 変数
+          #
+          # mods-enabled/files から参照される変数の定義
+          # PathにVersion情報 (3.0)が含まれているので、別環境や別Versionに設定を流用する場合は注意
+          raddbdir = /etc/freeradius/3.0
+          confdir = ${raddbdir}
+          modconfdir = ${confdir}/mods-config
+
+          #
+          # ログ
+          #
+          log {
+              #  標準出力 (stdout)にログを出力
+              destination = stdout
+
+              # stderr と stdout に出力される重要メッセージをハイライト
+              colourise = yes
+
+              # リクエストに含まれる User-Name の情報をログに記録
+              stripped_names = yes
+
+              # 全ての認証結果をログに記録
+              auth = yes
+
+              # 認証リクエストと共にパスワードを記録
+              # auth_badpass - パスワードが拒否された場合に記録
+              # auth_goodpass - パスワードが正しい場合に記録
+              auth_badpass = yes
+              auth_goodpass = yes
+          }
+
+          # NAD (Network Access Device)の定義
+          # CML 2.10.1 のデフォルトで内蔵されたNode Definitionから clients.conf の定義が削除されたため、該当部分を radiusd.conf 内に直接記述
+          #$INCLUDE clients.conf
+          client ALL-NETWORK {
+              ipaddr = *
+              secret = SharedSecretKey-123
+              require_message_authenticator = no
+              nas_type = other
+          }
+
+          #
+          # モジュールの読み込み
+          #
+          modules {
+              $INCLUDE mods-enabled/files
+
+              $INCLUDE mods-enabled/pap
+          }
+
+          #
+          # Virutal Server
+          #
+          # モジュールとしては読み込まず、必要な設定のみを直書き
+          #$INCLUDE sites-enabled/
+
+          server default {
+              # 認証リクエストを受け取る設定
+              listen {
+                  type = auth
+                  ipaddr = *
+                  port = 1812
+              }
+
+              # 認証要求パケットが届いた際の処理フロー
+              authorize {
+                  # users ファイルを検索
+                  files
+
+                  # 「NADから送られてきた User-Password」と「users ファイル内の Cleartext-Password」の比較準備
+                  pap
+              }
+
+              # 実際にパスワードが正しいか検証するセクション
+              authenticate {
+                  # PAP認証の場合の処理
+                  Auth-Type PAP {
+                      pap
+                  }
+              }
+          }
+      - name: users
+        content: |-
+          raduser Cleartext-Password := "Pa$$w0rd123"
+
+          radadmin Cleartext-Password := "AdminPa$$w0rd"
+              Cisco-AVPair = "shell:priv-lvl=15"
+      - name: boot.sh
+        content: |-
+          # insert more commands here
+          ip addr flush dev eth0
+          ip address add dev eth0 192.168.255.102/24
+          #
+          # keep the next line to indicate that the machine is ready
+          echo "READY" >/dev/console
+          exit 0
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n3
+    image_definition: null
+    label: radius02 (FreeRADIUS)
+    node_definition: radius
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 320
+    y: 160
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i1
+        label: eth1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i2
+        label: eth2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i3
+        label: eth3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: user-data
+        content: |-
+          #cloud-config
+          hostname: Ubuntu
+          manage_etc_hosts: True
+          system_info:
+            default_user:
+              name: cisco
+          password: cisco
+          chpasswd: { expire: False }
+          ssh_pwauth: True
+          ssh_authorized_keys:
+            - your-ssh-pubkey-line-goes-here
+          network:
+            version: 2
+            ethernets:
+              ens2:
+                dhcp4: false
+                addresses:
+                  - 192.168.255.201/24
+                routes:
+                  - to: default
+                    via: 192.168.255.1
+                nameservers:
+                  addresses:
+                    - 1.1.1.1
+                    - 1.0.0.1
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n4
+    image_definition: null
+    label: Ubuntu
+    node_definition: ubuntu
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -40
+    y: 280
+    interfaces:
+      - id: i0
+        label: ens2
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n5
+    image_definition: null
+    label: External Connector (NAT)
+    node_definition: external_connector
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -40
+    y: -160
+    interfaces:
+      - id: i0
+        label: port
+        mac_address: null
+        type: physical
+        slot: 0
+links:
+  - id: l0
+    n1: n5
+    n2: n0
+    i1: i0
+    i2: i0
+    conditioning: {}
+    label: External Connector (NAT)-port<->L2 Switch-port0
+  - id: l1
+    n1: n0
+    n2: n1
+    i1: i1
+    i2: i1
+    conditioning: {}
+    label: L2 Switch-port1<->IOS-XE-GigabitEthernet1
+  - id: l2
+    n1: n0
+    n2: n2
+    i1: i2
+    i2: i0
+    conditioning: {}
+    label: L2 Switch-port2<->radius01 (FreeRADIUS)-eth0
+  - id: l3
+    n1: n0
+    n2: n3
+    i1: i3
+    i2: i0
+    conditioning: {}
+    label: L2 Switch-port3<->radius02 (FreeRADIUS)-eth0
+  - id: l4
+    n1: n0
+    n2: n4
+    i1: i4
+    i2: i0
+    conditioning: {}
+    label: L2 Switch-port4<->Ubuntu-ens2
+lab:
+  description: ''
+  notes: ''
+  title: FreeRADIUS_Container_for_CML_2.10.1
+  node_staging:
+    enabled: false
+    start_remaining: true
+    abort_on_failure: false
+  version: 0.3.1
